@@ -1,1 +1,50 @@
 
+{
+  "schemaVersion": 2,
+  "enabled": true,
+  "showOnLaunch": true,
+  "goldUpdateCode": 22,
+  "versionName": "9.90",
+  "baseVersion": "47.6.3",
+  "forceUpdate": false,
+  "checkIntervalHours": 6,
+  "showAgainAfterHours": 12,
+  "whatsNew": {
+    "ar": "🆕 تحديث القاعدة إلى TikTok 47.6.3.\n🎨 قسم جديد للمظهر مع خيارات الفاتح والداكن وAMOLED، وتأثيرات Liquid Glass وتخصيص لون الواجهة.\n✅ إضافة شارات توثيق تظهر لمستخدمي الذهبي وآسيا، مع إرسال طلب التوثيق وتحديث القائمة يدويًا.\n🖼 إضافة خلفية للملف الشخصي وتحسين خيارات حفظ صور البروفايل والقصص.\n🔤 تطوير شاشة الخطوط والإيموجي مع البحث وأزرار التنزيل والحذف.\n🌍 تطوير خيارات محاكاة الشريحة والمنطقة ومطابقة البلد والتوقيت.\n✨ تحسين تصميم الإضافات والترجمات، وإظهار شارة «جديد» حتى تغيير الخيار لأول مرة.\n🛠 إصلاح انهيارات مرتبطة بفلترة الخلاصة ومستمعي تقدم النشر، وتحسين تنظيف طبقة الترجمة وقراءة نصوص الإشعارات.",
+    "en": "🆕 Updated the base to TikTok 47.6.3.\n🎨 New Appearance section with Light, Dark and AMOLED modes, Liquid Glass effects and interface color customization.\n✅ Added verification badges visible to Gold and Asia users, with verification requests and manual list refresh.\n🖼 Added profile backgrounds and improved profile photo and Story saving options.\n🔤 Redesigned font and emoji screens with search, download and delete buttons.\n🌍 Improved SIM spoofing and region controls, including country and timezone matching.\n✨ Refined add-on layouts and translations, with NEW badges that disappear after changing an option for the first time.\n🛠 Fixed crashes related to feed filtering and publishing progress listeners, and improved caption overlay cleanup and notification text loading."
+  },
+  "packages": {
+    "com.zhiliaoapp.musically": {
+      "packageName": "com.zhiliaoapp.musically",
+      "enabled": true,
+      "otaEnabled": false,
+      "goldUpdateCode": 22,
+      "versionName": "9.90",
+      "baseVersion": "47.6.3",
+      "downloadUrl": "",
+      "webUrl": "https://9aleh.com/tektokapk",
+      "sha256": "",
+      "fileSize": 0,
+      "whatsNew": {
+        "ar": "🆕 تحديث القاعدة إلى TikTok 47.6.3.\n🎨 قسم جديد للمظهر مع خيارات الفاتح والداكن وAMOLED، وتأثيرات Liquid Glass وتخصيص لون الواجهة.\n✅ إضافة شارات توثيق تظهر لمستخدمي الذهبي وآسيا، مع إرسال طلب التوثيق وتحديث القائمة يدويًا.\n🖼 إضافة خلفية للملف الشخصي وتحسين خيارات حفظ صور البروفايل والقصص.\n🔤 تطوير شاشة الخطوط والإيموجي مع البحث وأزرار التنزيل والحذف.\n🌍 تطوير خيارات محاكاة الشريحة والمنطقة ومطابقة البلد والتوقيت.\n✨ تحسين تصميم الإضافات والترجمات، وإظهار شارة «جديد» حتى تغيير الخيار لأول مرة.\n🛠 إصلاح انهيارات مرتبطة بفلترة الخلاصة ومستمعي تقدم النشر، وتحسين تنظيف طبقة الترجمة وقراءة نصوص الإشعارات.",
+        "en": "🆕 Updated the base to TikTok 47.6.3.\n🎨 New Appearance section with Light, Dark and AMOLED modes, Liquid Glass effects and interface color customization.\n✅ Added verification badges visible to Gold and Asia users, with verification requests and manual list refresh.\n🖼 Added profile backgrounds and improved profile photo and Story saving options.\n🔤 Redesigned font and emoji screens with search, download and delete buttons.\n🌍 Improved SIM spoofing and region controls, including country and timezone matching.\n✨ Refined add-on layouts and translations, with NEW badges that disappear after changing an option for the first time.\n🛠 Fixed crashes related to feed filtering and publishing progress listeners, and improved caption overlay cleanup and notification text loading."
+      }
+    },
+    "com.ss.android.ugc.trill": {
+      "packageName": "com.ss.android.ugc.trill",
+      "enabled": true,
+      "otaEnabled": false,
+      "goldUpdateCode": 22,
+      "versionName": "9.90",
+      "baseVersion": "47.6.3",
+      "downloadUrl": "",
+      "webUrl": "https://9aleh.com/tektokapk",
+      "sha256": "",
+      "fileSize": 0,
+      "whatsNew": {
+        "ar": "🆕 تحديث القاعدة إلى TikTok 47.6.3.\n🎨 قسم جديد للمظهر مع خيارات الفاتح والداكن وAMOLED، وتأثيرات Liquid Glass وتخصيص لون الواجهة.\n✅ إضافة شارات توثيق تظهر لمستخدمي الذهبي وآسيا، مع إرسال طلب التوثيق وتحديث القائمة يدويًا.\n🖼 إضافة خلفية للملف الشخصي وتحسين خيارات حفظ صور البروفايل والقصص.\n🔤 تطوير شاشة الخطوط والإيموجي مع البحث وأزرار التنزيل والحذف.\n🌍 تطوير خيارات محاكاة الشريحة والمنطقة ومطابقة البلد والتوقيت.\n✨ تحسين تصميم الإضافات والترجمات، وإظهار شارة «جديد» حتى تغيير الخيار لأول مرة.\n🛠 إصلاح انهيارات مرتبطة بفلترة الخلاصة ومستمعي تقدم النشر، وتحسين تنظيف طبقة الترجمة وقراءة نصوص الإشعارات.\n📱 تحسين أيقونة TikTok Asia وضبط حجم الشعار.",
+        "en": "🆕 Updated the base to TikTok 47.6.3.\n🎨 New Appearance section with Light, Dark and AMOLED modes, Liquid Glass effects and interface color customization.\n✅ Added verification badges visible to Gold and Asia users, with verification requests and manual list refresh.\n🖼 Added profile backgrounds and improved profile photo and Story saving options.\n🔤 Redesigned font and emoji screens with search, download and delete buttons.\n🌍 Improved SIM spoofing and region controls, including country and timezone matching.\n✨ Refined add-on layouts and translations, with NEW badges that disappear after changing an option for the first time.\n🛠 Fixed crashes related to feed filtering and publishing progress listeners, and improved caption overlay cleanup and notification text loading.\n📱 Improved the TikTok Asia icon and corrected the logo size."
+      }
+    }
+  }
+}
